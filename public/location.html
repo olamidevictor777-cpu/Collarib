@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colorib Boostrap templte Practice</title>
+  <link rel="stylesheet" href="./output.css">
+</head>
+<body>
+
+  <style>
+    html{
+      scroll-behavior: smooth;
+      scroll-padding-top: 140px;
+      
+    }
+    body{
+      overflow-x: hidden;
+    }
+      /* INITIAL STATE */
+  .fade-up{
+    opacity: 0;
+    transform: translateY(60px);
+    transition: all 1s ease;
+  }
+
+  /* ACTIVE STATE */
+  .fade-up.show{
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @keyframes fadeUp {
+    from{
+      opacity: 0;
+      transform: translateY(40px);
+    }
+
+    to{
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-fadeUp{
+    animation: fadeUp 1s ease forwards;
+  }
+  
+
+
+  </style>
+
+
+          <header class="fixed top-0 left-0 w-full z-50 ">
+              <div class="flex bg-gray-900">
+                  <div class="flex">
+                    <a href="#"><div class=" bg-gray-900 w-45 h-15 pt-3.5 pl-3.5">
+                      <img class="bg-[gray-900] w-30 cursor-pointer" src="./Image/image.png" alt="">
+                  </div>
+                    </a>
+
+                  <div class=" bg-gray-800 w-45 h-15 pt-3.5 pl-3.5">
+                    <div class="text-gray-400 text-center pt-1.5">BREWHOUSE</div>
+                  </div>
+                    </div>
+                        <div class="  items-center flex justify-end w-full gap-4">
+                <div class="text-gray-400 hover:text-gray-300 border-l border-gray-400 h-full   items-center flex justify-end w-10">
+                  <i data-lucide="monitor"></i>
+                </div>
+
+                <div class="text-gray-400 hover:text-gray-300 border-l border-gray-400 h-full   items-center flex justify-end w-10">
+                  <i data-lucide="tablet"></i>
+                </div>
+
+                <div class="text-gray-400 hover:text-gray-300 border-l border-gray-400 h-full   items-center flex justify-end w-10">
+                  <i data-lucide="smartphone"></i>
+                </div>
+
+                <div class="text-gray-400 hover:text-gray-300 border-l border-gray-400 h-full   items-center flex justify-end w-10">
+                  <i data-lucide="heart"></i>
+                </div>
+
+                <div class="text-white bg-green-400  h-full   items-center flex justify-center w-10">
+                  <i data-lucide="shopping-cart"></i>
+                </div>
+
+                <div class="text-gray-400 hover:text-gray-300 h-full   items-center flex justify-center w-10">
+                  <i data-lucide="x"></i>
+                </div>
+              </div>
+                  </div>
+          </header>
+     
+          <nav class=" px-10 py-4 h-25 fixed top-10 left-0 w-full bg-[#634c41] z-20 shadow-sm flex tems-center">
+            <div class="flex items-center ">
+
+              <div class="w-13 h-13 bg-[#846358] flex items-center justify-center rounded-full">
+                <i data-lucide="coffee" class="text-white w-7 h-7"></i>
+              </div>
+
+              <div class="ml-5 text-xl leading-5">
+                <span class="font-bold">Roast & Co.</span> <br> 
+                <span class="text-[0.825rem] opacity-50">Speciality Coffee Roasters</span>
+              </div>
+
+              <ul class="flex items-center pl-80 gap-8 text-[0.9rem]  w-fit">
+                <li><a href="./index.html" class="hover:text-white text-stone-200 hover:border-b">Menu</a></li>
+                <li><a href="#Our Story" class="hover:text-white text-stone-200 hover:border-b">Our Story</a></li>
+                <li><a href="#Process" class="hover:text-white text-stone-200">Process</a></li>
+                <li><a href="#Locations" class="hover:text-white text-stone-200">Locations</a></li>
+                <li><a href="./shop.html" class="hover:text-white text-stone-200">Shop</a></li>
+                <i class="ml-30 opacity-70 hover:bg-[#9c8c86] px-1 py-1 rounded-full" data-lucide="moon"></i>
+                <a class="bg-white text-[#9f7f74] px-4 py-2 rounded-3xl font-medium transition duration-700 hover:bg-[#f4f0ef]" href="#">
+                    Order online </a>
+              </ul>
+            </div>
+          </nav>
+
+
+        <section class="pt-50 text-center bg-[#634c41] ">
+
+        <div class="bg-[#634c41] text-[#fff8f5] text-center px-6 py-16 pb-30">
+
+          <h2 class="font-serif text-5xl  mb-3 tracking-wide font-bold">
+        Our Locations
+          </h2>
+
+        <p class="mx-auto mt-4 opacity-70 text-lg">Find your nearest Roast & Co. and experience specialty coffee in person
+
+        </p>
+        </div>`
+        </section>
+
+          <section class="mt-30"> 
+
+            <div class="flex justify-center h-fit">
+
+          <div class="flex justify-center gap-10 overflow-hidden mt-10">
+
+          <div class="group bg-[#FFF8F6] rounded-2xl pb-10 transition-colors duration-300">
+          <div class="overflow-hidden rounded-t-2xl">
+          <img class="w-90 h-60 transform transition-transform duration-500 scale-110 group-hover:scale-100" src="./Image/pearl.jpeg" alt="House Blend">
+          </div>
+
+      <h1 class="pt-6 pl-3 font-serif text-xl font-bold text-black">Pearl District</h1>
+
+      <div class="flex gap-5 ml-2 py-3">
+    <i data-lucide="map-pin" class="w-4 h-4 text-[#806155]"></i>
+    <span class="text-sm  opacity-70">123 Roastery Lane, Portland, OR 97201</span> 
+    </div>
+
+      <div class="flex gap-5 ml-2 py-3">
+    <i data-lucide="phone" class="w-4 h-4 text-[#806155]"></i>
+    <span class="text-sm  opacity-70">(555) 234-5678</span> 
+    </div>
+
+    <div class="flex gap-5 ml-2 py-3">
+    <i data-lucide="clock" class="w-4 h-4 text-[#806155]"></i>
+    <span class="text-sm  opacity-70">Mon-Fri 7am-7pm, Sat-Sun 8am-6pm</span> 
+    </div>
+
+
+      <span class="text-sm ml-3 px-2 py-1 rounded-full text-[#8b6d62]  bg-[#F4EAE6]">Roastery Tours</span> <span  class="text-sm  ml-5 px-2 py-1 rounded-full text-[#8b6d62] bg-[#F4EAE6]">Pour Over Bar</span> <br>
+      <span  class="text-sm  ml-3 mt-3 inline-block px-2 py-1 rounded-full text-[#8b6d62] bg-[#F4EAE6]">Outdoor Seating</span> <br>
+      <span  class="text-sm  ml-3 mt-7 inline-block px-2 py-1 rounded-full text-[#8b6d62] ">Get directions</span>
+
+
+        </div>
+
+
+            
+          <div class="group bg-[#FFF8F6]  rounded-2xl pb-10 transition-colors duration-300  ">  
+          <div class="overflow-hidden rounded-t-2xl">
+          <img class="w-90 h-60 transform transition-transform duration-500 scale-110 group-hover:scale-100" src="./Image/aba.jpeg" alt="House Blend">
+          </div>
+
+      <h1 class="pt-6 pl-3 font-serif text-xl font-bold text-black ">Alberta Arts</h1>
+      <div class="flex gap-5 ml-2 py-3">
+    <i data-lucide="map-pin" class="w-4 h-4 text-[#806155]"></i>
+    <span class="text-sm opacity-70">456 Alberta St, Portland, OR 97211</span> 
+    </div>
+
+      <div class="flex gap-5 ml-2 py-3">
+    <i data-lucide="phone" class="w-4 h-4 text-[#806155]"></i>
+    <span class="text-sm opacity-70">(555) 234-5678</span> 
+    </div>
+
+      <div class="flex gap-5 ml-2 py-3">
+    <i data-lucide="clock" class="w-4 h-4 text-[#806155]"></i>
+    <span class="text-sm opacity-70 ">Mon-Fri 7am-7pm, Sat-Sun 8am-6pm</span> 
+    </div>
+
+    <span  class="text-sm  ml-3 px-2 py-1 rounded-full text-[#8b6d62] bg-[#F4EAE6]">Drive-Thru</span> 
+      <span  class="text-sm  ml-3 mt-3 inline-block px-2 py-1 rounded-full text-[#8b6d62] bg-[#F4EAE6]">Coworking Space</span> <br>
+      <span  class="text-sm  ml-3 mt-7 inline-block px-2 py-1 rounded-full text-[#8b6d62] ">Get directions</span>
+
+
+          </div>
+
+            
+          <div class="group bg-[#FFF8F6] rounded-2xl pb-10 transition-colors duration-300">
+          <div class="overflow-hidden rounded-t-2xl">
+          <img class="w-90 h-60 transform transition-transform duration-500 scale-110 group-hover:scale-100" src="./Image/howthron.jpeg" alt="House Blend">
+          </div>
+
+      <h1 class="pt-6 pl-3 font-serif text-xl font-bold text-black">Hawthorne</h1>
+      <div class="flex gap-5 ml-2 py-3">
+    <i data-lucide="map-pin" class="w-4 h-4 text-[#806155]"></i>
+    <span class="text-sm opacity-70">789 Hawthorne Blvd, Portland, OR 97214</span> 
+    </div>
+
+      <div class="flex gap-5 ml-2 py-3">
+    <i data-lucide="phone" class="w-4 h-4 text-[#806155]"></i>
+    <span class="text-sm opacity-70">(555) 234-5678</span> 
+    </div>
+
+      <div class="flex gap-5 ml-2 py-3">
+    <i data-lucide="clock" class="w-4 h-4 text-[#806155]"></i>
+    <span class="text-sm opacity-70 ">Daily 7am-7pm</span> 
+    </div>
+
+    <span  class="text-sm  ml-3 px-2 py-1 rounded-full text-[#8b6d62] bg-[#F4EAE6]">Dog Friendly Patio</span> 
+      <span  class="text-sm  ml-3 mt-3 inline-block px-2 py-1 rounded-full text-[#8b6d62] bg-[#F4EAE6]">Live Music Fridays</span> <br>
+      <span  class="text-sm  ml-3 mt-7 inline-block px-2 py-1 rounded-full text-[#8b6d62] ">Get directions</span>
+          </div>
+
+          </div>
+
+            </div>
+
+                  <div class="flex justify-center">
+                    <button class="bg-[#84685E] text-[#FFF8F6] px-6 py-3 rounded-full font-medium  hover:bg-[#735A51] ">
+  Contact Us
+                    </button>
+                  </div>
+          </section>
+
+
+
+        <section class="bg-[#FAF6F0] py-30 px-4 text-center mt-20">
+  <div class= "">
+
+    <h2 class="font-serif text-3xl md:text-4xl  text-gray-900 tracking-tight mb-3">
+      Questions or Catering Inquiries?
+
+    </h2>
+    
+    <p class="text-gray-600 text-sm   font-normal tracking-wide text-center">
+      We'd love to hear from you. Reach out for private events, wholesale inquiries, <br> or just to say hello.
+
+
+    </p>
+
+  </div>
+        </section>
+
+
+       <section class="bg-[#FAF6F0] pb-24 px-4">
+
+      <div class=" mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 items-flex">
+        
+        <div class="relative bg-[#806155] text-white rounded-3xl p-8 flex flex-col justify-between shadow-sm ">
+
+          <span class="absolute top-6 right-6 bg-[#EAB308] text-[#806155] text-xs font-bold px-3 py-1 rounded-full shadow-sm">
+            Most Popular
+          </span>
+          
+          <div>
+            <h3 class="font-serif text-2xl font-bold mb-2 pt-4">Weekly Roast</h3>
+            <p class="text-white/80 text-sm mb-8">Fresh beans delivered every week</p>
+          </div>
+          
+          <div>
+            <div class="flex items-baseline gap-1 mb-6">
+              <span class="text-4xl font-bold font-sans">$64</span>
+              <span class="text-white/70 text-sm">per month</span>
+            </div>
+            <a href="#" class="block w-full bg-white text-[#806155] text-center font-semibold py-3 rounded-full ">
+              Subscribe Now
+            </a>
+          </div>
+        </div>
+
+        
+        <div class="bg-white text-gray-900 rounded-3xl p-8 flex flex-col justify-between shadow-sm ">
+          <div>
+            <h3 class="font-serif text-2xl font-bold text-gray-900 mb-2">Bi-Weekly Roast</h3>
+            <p class="text-gray-500 text-sm mb-8">Perfect for moderate coffee drinkers</p>
+          </div>
+          
+          <div>
+            <div class="flex items-baseline gap-1 mb-6">
+              <span class="text-4xl font-bold font-sans">$36</span>
+              <span class="text-gray-500 text-sm">per month</span>
+            </div>
+            <a href="#" class="block w-full bg-[#806155] text-white text-center font-semibold py-3 rounded-full ">
+              Subscribe Now
+            </a>
+          </div>
+        </div>
+
+        
+        <div class="bg-white text-gray-900 rounded-3xl p-8 flex flex-col justify-between shadow-sm ">
+          <div>
+            <h3 class="font-serif text-2xl font-bold text-gray-900 mb-2">Monthly Discovery</h3>
+            <p class="text-gray-500 text-sm mb-8">A new single origin every month</p>
+          </div>
+          
+          <div>
+            <div class="flex items-baseline gap-1 mb-6">
+              <span class="text-4xl font-bold font-sans">$22</span>
+              <span class="text-gray-500 text-sm">per month</span>
+            </div>
+            <a href="#" class="block w-full bg-[#806155] text-white text-center font-semibold py-3 rounded-full ">
+              Subscribe Now
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+       </section>
+
+
+        <section class=" pb-24 px-20 mt-40">
+      
+  <div class=" flex gap-30 ">
+    
+     
+    <div class="flex flex-col items-start space-y-6">
+
+      <h2 class="font-serif text-3xl md:text-4xl font-bold text-gray-900 tracking-tight">
+        Gift Cards
+      </h2>
+      
+      <p class="text-gray-600 text-sm md:text-base leading-relaxed max-w-md">
+        Give the gift of great coffee. E-gift cards delivered instantly, or physical cards available at our locations.
+      </p>
+      
+      <div class="flex flex-wrap gap-3 pt-2">
+        <button class="border border-[#806155]/20 text-gray-900 font-medium px-5 py-2 rounded-full bg-white ">
+          $25
+        </button>
+        <button class="border border-[#806155]/20 text-gray-900 font-medium px-5 py-2 rounded-full bg-white ">
+          $50
+        </button>
+        <button class="border border-[#806155]/20 text-gray-900 font-medium px-5 py-2 rounded-full bg-white hover:border-[#806155] ">
+          $75
+        </button>
+        <button class="border border-[#806155]/20 text-gray-900 font-medium px-5 py-2 rounded-full bg-white hover:border-[#806155] ">
+          $100
+        </button>
+      </div>
+      
+      <a href="#" class="inline-block bg-[#806155] text-white font-medium px-6 py-3 rounded-full ">
+        Purchase Gift Card
+      </a>
+    </div>
+
+    <div>
+      <img class="rounded-xl" src="./Image/oppo.jpeg" height="600" width="600" alt="">
+    </div>
+
+  </div>
+
+        </section>
+
+
+
+        <footer class="mt-20 bg-[#806155]  text-white py-10 px-20 ">
+
+          <div class="flex border-b border-stone-400 pb-15">
+
+            <div>
+              <div class="flex items-center">     
+                                    <!-- Logo -->
+              <div class="w-10 h-10 bg-white flex items-center justify-center rounded-full ">
+                <i data-lucide="coffee" class="text-[#846358] w-5 h-5"></i>
+              </div>
+
+              <!-- Brand Name -->
+                <a href="" class="font-bold ml-2">Roast & Co.</a> 
+                </div>
+
+                <p class=" text-[0.875rem] mt-5 text-white">Artisan coffee roasters dedicated to <br> sourcing, roasting, and serving the finest <br> specialty coffees from around the world.</p>
+            </div> 
+            
+            <div class="grid grid-cols-3 gap-40 ml-20">
+              
+            <div class="ml-10 ">
+                <h3 class="font-bold text-lg mb-4">Menu</h3>
+                <ul class="text-[0.9rem] mt-6  leading-8">
+                  <li><a href="#Menu" class="text-gray-300 hover:text-white ">Expresso Drinks</a></li>
+                  <li><a href="#Our Story" class="text-gray-300 hover:text-white">Pour Overs</a></li>
+                  <li><a href="#Process" class="text-gray-300 hover:text-white">Cold Drinks</a></li>
+                  <li><a href="#Locations" class="text-gray-300 hover:text-white">Pastries</a></li>
+                </ul>
+            </div>
+            
+            <div class="ml-10 ">
+                <h3 class="font-bold text-lg mb-4">Shop</h3>
+                <ul class="text-[0.9rem] mt-6  leading-8">
+                  <li><a href="#Menu" class="text-gray-300 hover:text-white ">Cofee Beans</a></li>
+                  <li><a href="#Process" class="text-gray-300 hover:text-white">Subscriptions</a></li>
+                  <li><a href="#Locations" class="text-gray-300 hover:text-white">Merchandise</a></li>
+                  <li><a href="#Locations" class="text-gray-300 hover:text-white">Gift Cards</a></li>
+
+                </ul>
+            </div>  
+
+                  <div class="ml-10 ">
+                <h3 class="font-bold text-lg mb-4">Company</h3>
+                <ul class="text-[0.9rem] mt-6  leading-8">
+                  <li><a href="#Our Story" class="text-gray-300 hover:text-white">Our Story</a></li>
+                  <li><a href="#Locations" class="text-gray-300 hover:text-white">Locations</a></li>
+                  <li><a href="#Locations" class="text-gray-300 hover:text-white">Careers</a></li>
+                  <li><a href="#Contact" class="text-gray-300 hover:text-white">Contact</a></li>
+
+
+                </ul>
+            </div>  
+
+
+                     
+            </div>
+
+          </div>  
+
+          <div class="border-b border-stone-400 pb-10">
+            
+                        <div class="grid grid-cols-3 gap-40  mt-10">
+              
+            <div class="">
+                <h3 class="font-bold text-lg mb-4 text-[#d7cf77]">Hours</h3>
+                <ul class="text-[0.9rem] mt-3  leading-5 text-[#EADDD7]">
+                 <h1>Mon-Fri: 7am - 7pm</h1>
+                  <h1>Sat-Sun: 8am - 6pm </h1>
+                </ul>
+            </div>
+            
+            <div class="">
+                <h3 class="font-bold text-lg mb-4  text-[#d7cf77]">Contact</h3>
+                <ul class="text-[0.9rem] mt-3  leading-5 text-[#EADDD7]">
+                 <h1>hello@roastandco.com</h1>
+                  <h1>(555) 234-5678</h1>
+                </ul>
+            </div>
+
+            <div class="">
+                <h3 class="font-bold text-lg mb-4 text-[#d7cf77]">Flagship Location</h3>
+                <ul class="text-[0.9rem] mt-3  leading-5 text-[#EADDD7]">
+                 <h1>123 Roastery Lane</h1>
+                  <h1>Portland, OR 97201</h1>
+                </ul>
+            </div>
+
+
+                     
+            </div>
+
+          </div>
+
+        <div class="flex ">
+
+          <p class="text-sm pt-10">© 2026 Roast & Co.. All rights reserved.</p>
+          <a href="#" class="pt-10 text-sm ml-165 text-[#EADDD7] hover:text-white">Privacy Policy </a>
+          <a href="#" class="text-sm pt-10 pl-10 text-[#EADDD7] hover:text-white">Terms of Service</a>
+
+        </div>
+
+
+          
+        </footer>
+
+
+       <script src="https://unpkg.com/lucide@latest"></script>
+        <script>
+          lucide.createIcons();
+        </script>
+
+
+</body>
+</html>
